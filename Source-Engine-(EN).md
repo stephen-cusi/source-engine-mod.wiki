@@ -56,7 +56,7 @@ python waf build
 - The waf build system automatically detects ARM64 native compilation
 - No cross-compilation flags needed when building on ARM64 hardware
 - `d3dx9` is automatically skipped on ARM64 (not available)
-- Use `--build-games=hl2mp` for dedicated server with HL2MP support
+- Use `-d` flag to build dedicated server
 
 ## OSX
 
