@@ -32,6 +32,8 @@
 
 This fork supports native ARM64 compilation for Windows on ARM devices (e.g., Snapdragon X Elite).
 
+**Note: Currently only dedicated server build is supported on WoA. Full game client requires additional work.**
+
 ### Prerequisites
 
 1. Install Visual Studio 2022 with **Desktop development with C++** workload
@@ -54,7 +56,7 @@ python waf build
 - The waf build system automatically detects ARM64 native compilation
 - No cross-compilation flags needed when building on ARM64 hardware
 - `d3dx9` is automatically skipped on ARM64 (not available)
-- For dedicated server: `python waf configure -T release -d --build-games=hl2mp`
+- Use `--build-games=hl2mp` for dedicated server with HL2MP support
 
 ## OSX
 
