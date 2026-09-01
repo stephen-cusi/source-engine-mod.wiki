@@ -54,23 +54,7 @@ python waf build
 - The waf build system automatically detects ARM64 native compilation
 - No cross-compilation flags needed when building on ARM64 hardware
 - `d3dx9` is automatically skipped on ARM64 (not available)
-- Libraries are expected in `lib/win32/arm64/` directory
 - For dedicated server: `python waf configure -T release -d --build-games=hl2mp`
-
-### Library Structure
-
-```
-lib/
-  win32/
-    arm64/     ← ARM64 libraries go here
-      SDL2.lib
-      SDL2.dll
-      libjpeg.lib
-      libpng.lib
-      libz.lib
-    amd64/     ← x86_64 libraries
-    x86/       ← x86 libraries
-```
 
 ## OSX
 
