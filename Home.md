@@ -8,7 +8,7 @@ Welcome to the source-engine-mod wiki!
 ## Features
 
 - Android, OSX, FreeBSD, Windows, Linux( glibc, musl ) support
-- Arm support( except windows )
+- Arm support
 - **Windows on ARM (WoA) native support** (Snapdragon X Elite, etc.)
 - 64bit support
 - Modern toolchains support
